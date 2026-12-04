@@ -45,12 +45,12 @@
 ## 專案
 
 <!-- downloads:start -->
-**總下載次數： 195,140**
+**總下載次數： 195,328**
 
 | 專案 | 簡介 | 維護狀態 | 最新版本 | Stars | 下載次數 |
 | --- | --- | --- | --- | ---: | ---: |
-| [yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2) | 重新打造的 Windows 可攜式媒體下載工具圖形介面。 | 維護中 | [2026.12.02](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/latest) | 321 | 17,722 |
-| [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) | 最初為 yt-dlp 製作的 Windows 圖形介面。 | 停止維護 | [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/latest) | 2,750 | 177,359 |
+| [yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2) | 重新打造的 Windows 可攜式媒體下載工具圖形介面。 | 維護中 | [2026.12.02](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/latest) | 325 | 17,883 |
+| [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) | 最初為 yt-dlp 製作的 Windows 圖形介面。 | 停止維護 | [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/latest) | 2,749 | 177,386 |
 | [MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition) | 影片渲染與畫質強化。 | 維護中 | [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/latest) | 2 | 42 |
 | [RelayGate](https://github.com/kannagi0303/RelayGate) | 用於網路流量路由與內容處理的 Windows 工具。 | 維護中 | [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/latest) | 4 | 17 |
 <!-- downloads:end -->
