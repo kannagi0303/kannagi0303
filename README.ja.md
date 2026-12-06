@@ -45,13 +45,13 @@
 ## プロジェクト
 
 <!-- downloads:start -->
-**総ダウンロード数： 195,579**
+**総ダウンロード数： 195,875**
 
 | プロジェクト | 概要 | メンテナンス状況 | 最新リリース | Stars | ダウンロード数 |
 | --- | --- | --- | --- | ---: | ---: |
-| [yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2) | メディアダウンローダー向けに作り直した Windows 用ポータブル GUI。 | メンテナンス中 | [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/latest) | 327 | 18,074 |
-| [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) | yt-dlp 向けの初代 Windows 用 GUI。 | メンテナンス終了 | [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/latest) | 2,751 | 177,440 |
-| [MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition) | 動画のレンダリングと画質向上。 | メンテナンス中 | [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/latest) | 2 | 45 |
+| [yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2) | メディアダウンローダー向けに作り直した Windows 用ポータブル GUI。 | メンテナンス中 | [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/latest) | 329 | 18,348 |
+| [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) | yt-dlp 向けの初代 Windows 用 GUI。 | メンテナンス終了 | [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/latest) | 2,754 | 177,459 |
+| [MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition) | 動画のレンダリングと画質向上。 | メンテナンス中 | [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/latest) | 2 | 48 |
 | [RelayGate](https://github.com/kannagi0303/RelayGate) | 通信のルーティングやコンテンツ処理を行う Windows 用ツール。 | メンテナンス中 | [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/latest) | 4 | 20 |
 <!-- downloads:end -->
 
