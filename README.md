@@ -22,7 +22,7 @@ I like to achieve more with less.
 
 ## Development and Maintenance
 
-All of these projects are developed in my free time outside my full-time job.
+I work full-time and build these projects in my free time. Feel free to leave a message. I’ll reply when I can.
 
 My time and resources are limited. I usually do not have a detailed testing plan or enough time to test all possible use cases, hardware, and system environments.
 
@@ -45,17 +45,34 @@ Feel free to communicate with me in English, Traditional Chinese, or Japanese.
 ## Projects
 
 <!-- downloads:start -->
-**Total downloads: 198,045**
+**Total downloads: 198,080**
 
-| Project | Description | Status | Latest release | Stars | Downloads |
-| --- | --- | --- | --- | ---: | ---: |
-| [yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2) | A rebuilt, portable Windows GUI for media downloaders. | Active | [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/latest) | 342 | 20,171 |
-| [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) | The original Windows GUI for yt-dlp. | No longer maintained | [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/latest) | 2,761 | 177,780 |
-| [MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition) | Video rendering and enhancement. | Active | [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/latest) | 5 | 74 |
-| [RelayGate](https://github.com/kannagi0303/RelayGate) | A Windows web traffic tool for routing and content processing. | Active | [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/latest) | 4 | 20 |
+### Apps
+
+- **[yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2)** — A portable video downloader for Windows.<br>
+  Latest [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.05) → 2,050 downloads · 20,192 total · ★ 342
+- **[Sunohozen](https://github.com/kannagi0303/Sunohozen)** — Back up and play your Suno songs on Windows.<br>
+  Latest [v0.2.0](https://github.com/kannagi0303/Sunohozen/releases/tag/v0.2.0) → 0 downloads · 0 total
+- **[MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition)** — Improve video quality and motion on Windows.<br>
+  Latest [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.1) → 42 downloads · 75 total · ★ 5
+- **[RelayGate](https://github.com/kannagi0303/RelayGate)** — A Windows proxy for filtering and routing web traffic.<br>
+  Latest [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/tag/v0.4.0) → 2 downloads · 20 total · ★ 4
+- **[yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui)** — The original Windows GUI for yt-dlp.<br>
+  No longer maintained · Latest [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,398 downloads · 177,789 total · ★ 2,761
+
+### Libraries
+
+- **[SharedYAML](https://github.com/kannagi0303/SharedYAML)** — Share YAML data across apps and watch for changes.<br>
+  Latest [v0.4.1](https://github.com/kannagi0303/SharedYAML/releases/tag/v0.4.1) → 2 downloads · 4 total
+- **[LocaleYAML](https://github.com/kannagi0303/LocaleYAML)** — Translate Rust apps with YAML and reload translations live.
+- **[egui_rell](https://github.com/kannagi0303/egui_rell)** — A XAML-like layout library for egui.
+
+### Other repositories
+
+- **[kannagi0303](https://github.com/kannagi0303/kannagi0303)** — My GitHub profile and project statistics.
 <!-- downloads:end -->
 
-Download counts include assets from all currently available GitHub Releases, not just the latest release. Statistics are updated daily.
+The first count is for the latest release. The total includes all public releases. Counts update daily.
 
 For project-related questions, suggestions, or bug reports, please use the relevant repository's Issues or Discussions.
 

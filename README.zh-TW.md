@@ -22,7 +22,7 @@
 
 ## 關於開發與維護
 
-這些專案都是利用我全職工作以外的時間製作的。
+我有一份全職工作，這些專案都是利用空閒時間開發的。歡迎留言交流，我會找時間回覆。
 
 我的時間與資源有限，通常沒有縝密的測試計畫，也沒有足夠的時間驗證所有可能的使用情境、硬體與系統環境。
 
@@ -45,17 +45,34 @@
 ## 專案
 
 <!-- downloads:start -->
-**總下載次數： 198,045**
+**總下載次數：198,080**
 
-| 專案 | 簡介 | 維護狀態 | 最新版本 | Stars | 下載次數 |
-| --- | --- | --- | --- | ---: | ---: |
-| [yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2) | 重新打造的 Windows 可攜式媒體下載工具圖形介面。 | 維護中 | [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/latest) | 342 | 20,171 |
-| [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) | 最初為 yt-dlp 製作的 Windows 圖形介面。 | 停止維護 | [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/latest) | 2,761 | 177,780 |
-| [MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition) | 影片渲染與畫質強化。 | 維護中 | [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/latest) | 5 | 74 |
-| [RelayGate](https://github.com/kannagi0303/RelayGate) | 用於網路流量路由與內容處理的 Windows 工具。 | 維護中 | [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/latest) | 4 | 20 |
+### 應用程式
+
+- **[yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2)** — Windows 可攜式影片下載工具。<br>
+  最新版 [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.05) → 2,050 次下載 · 累計 20,192 次下載 · ★ 342
+- **[Sunohozen](https://github.com/kannagi0303/Sunohozen)** — 在 Windows 上備份和播放 Suno 歌曲。<br>
+  最新版 [v0.2.0](https://github.com/kannagi0303/Sunohozen/releases/tag/v0.2.0) → 0 次下載 · 累計 0 次下載
+- **[MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition)** — 提升 Windows 影片畫質與播放流暢度。<br>
+  最新版 [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.1) → 42 次下載 · 累計 75 次下載 · ★ 5
+- **[RelayGate](https://github.com/kannagi0303/RelayGate)** — 用於過濾和轉送網路流量的 Windows 代理伺服器。<br>
+  最新版 [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/tag/v0.4.0) → 2 次下載 · 累計 20 次下載 · ★ 4
+- **[yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui)** — 最初為 yt-dlp 製作的 Windows 圖形介面。<br>
+  停止維護 · 最新版 [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,398 次下載 · 累計 177,789 次下載 · ★ 2,761
+
+### 程式庫
+
+- **[SharedYAML](https://github.com/kannagi0303/SharedYAML)** — 讓多個應用程式共用 YAML 資料，並即時接收變更通知。<br>
+  最新版 [v0.4.1](https://github.com/kannagi0303/SharedYAML/releases/tag/v0.4.1) → 2 次下載 · 累計 4 次下載
+- **[LocaleYAML](https://github.com/kannagi0303/LocaleYAML)** — 用 YAML 翻譯 Rust 應用程式，儲存後即時更新。
+- **[egui_rell](https://github.com/kannagi0303/egui_rell)** — 適用於 egui 的類 XAML 排版程式庫。
+
+### 其他倉庫
+
+- **[kannagi0303](https://github.com/kannagi0303/kannagi0303)** — 我的 GitHub 個人首頁與專案統計。
 <!-- downloads:end -->
 
-下載次數包含目前所有 GitHub Releases 附件的下載量，而不只是最新版本。統計資料每日更新。
+最新版下載只計算最新正式版的附件下載次數。累計下載包含所有公開版本。統計每日更新。
 
 如果有專案相關的問題、建議或錯誤回報，請使用各專案的 Issues 或 Discussions。
 

@@ -22,7 +22,7 @@
 
 ## 開発とメンテナンスについて
 
-これらのプロジェクトはすべて、フルタイムの仕事以外の時間を使って開発しています。
+フルタイムで働きながら、空いた時間に開発しています。お気軽にメッセージをお寄せください。時間ができ次第、お返事します。
 
 使える時間やリソースには限りがあります。綿密なテスト計画を立てることは少なく、あらゆる利用状況、ハードウェア、システム環境を検証する時間も十分にはありません。
 
@@ -45,17 +45,34 @@
 ## プロジェクト
 
 <!-- downloads:start -->
-**総ダウンロード数： 198,045**
+**総ダウンロード数：198,080**
 
-| プロジェクト | 概要 | メンテナンス状況 | 最新リリース | Stars | ダウンロード数 |
-| --- | --- | --- | --- | ---: | ---: |
-| [yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2) | メディアダウンローダー向けに作り直した Windows 用ポータブル GUI。 | メンテナンス中 | [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/latest) | 342 | 20,171 |
-| [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) | yt-dlp 向けの初代 Windows 用 GUI。 | メンテナンス終了 | [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/latest) | 2,761 | 177,780 |
-| [MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition) | 動画のレンダリングと画質向上。 | メンテナンス中 | [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/latest) | 5 | 74 |
-| [RelayGate](https://github.com/kannagi0303/RelayGate) | 通信のルーティングやコンテンツ処理を行う Windows 用ツール。 | メンテナンス中 | [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/latest) | 4 | 20 |
+### アプリ
+
+- **[yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2)** — Windows 用のポータブル動画ダウンローダー。<br>
+  最新版 [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.05) → 2,050 件のダウンロード · 累計 20,192 件のダウンロード · ★ 342
+- **[Sunohozen](https://github.com/kannagi0303/Sunohozen)** — Windows で Suno の曲をバックアップして再生できます。<br>
+  最新版 [v0.2.0](https://github.com/kannagi0303/Sunohozen/releases/tag/v0.2.0) → 0 件のダウンロード · 累計 0 件のダウンロード
+- **[MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition)** — Windows で動画の画質と動きの滑らかさを向上させます。<br>
+  最新版 [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.1) → 42 件のダウンロード · 累計 75 件のダウンロード · ★ 5
+- **[RelayGate](https://github.com/kannagi0303/RelayGate)** — Web 通信のフィルタリングと転送を行う Windows 用プロキシ。<br>
+  最新版 [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/tag/v0.4.0) → 2 件のダウンロード · 累計 20 件のダウンロード · ★ 4
+- **[yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui)** — yt-dlp 向けの初代 Windows 用 GUI。<br>
+  メンテナンス終了 · 最新版 [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,398 件のダウンロード · 累計 177,789 件のダウンロード · ★ 2,761
+
+### ライブラリ
+
+- **[SharedYAML](https://github.com/kannagi0303/SharedYAML)** — 複数のアプリで YAML データを共有し、変更を監視できます。<br>
+  最新版 [v0.4.1](https://github.com/kannagi0303/SharedYAML/releases/tag/v0.4.1) → 2 件のダウンロード · 累計 4 件のダウンロード
+- **[LocaleYAML](https://github.com/kannagi0303/LocaleYAML)** — Rust アプリの翻訳を YAML で管理し、変更をすぐに反映します。
+- **[egui_rell](https://github.com/kannagi0303/egui_rell)** — egui 向けの XAML 風レイアウトライブラリ。
+
+### その他のリポジトリ
+
+- **[kannagi0303](https://github.com/kannagi0303/kannagi0303)** — GitHub のプロフィールとプロジェクト統計。
 <!-- downloads:end -->
 
-ダウンロード数は最新リリースだけでなく、現在公開されているすべての GitHub Releases の添付ファイルを対象としています。統計は毎日更新されます。
+最新版は最新の正式リリース、累計は公開中の全リリースの添付ファイルを対象に集計しています。毎日更新します。
 
 プロジェクトに関する質問、ご提案、不具合の報告は、各リポジトリの Issues または Discussions をご利用ください。
 
