@@ -45,13 +45,13 @@ Feel free to communicate with me in English, Traditional Chinese, or Japanese.
 ## Projects
 
 <!-- downloads:start -->
-**Total downloads: 197,917**
+**Total downloads: 198,045**
 
 | Project | Description | Status | Latest release | Stars | Downloads |
 | --- | --- | --- | --- | ---: | ---: |
-| [yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2) | A rebuilt, portable Windows GUI for media downloaders. | Active | [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/latest) | 341 | 20,069 |
-| [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) | The original Windows GUI for yt-dlp. | No longer maintained | [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/latest) | 2,761 | 177,756 |
-| [MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition) | Video rendering and enhancement. | Active | [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/latest) | 5 | 72 |
+| [yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2) | A rebuilt, portable Windows GUI for media downloaders. | Active | [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/latest) | 342 | 20,171 |
+| [yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui) | The original Windows GUI for yt-dlp. | No longer maintained | [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/latest) | 2,761 | 177,780 |
+| [MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition) | Video rendering and enhancement. | Active | [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/latest) | 5 | 74 |
 | [RelayGate](https://github.com/kannagi0303/RelayGate) | A Windows web traffic tool for routing and content processing. | Active | [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/latest) | 4 | 20 |
 <!-- downloads:end -->
 
