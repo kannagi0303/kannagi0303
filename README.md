@@ -45,26 +45,27 @@ Feel free to communicate with me in English, Traditional Chinese, or Japanese.
 ## Projects
 
 <!-- downloads:start -->
-**Total downloads: 198,080**
+**Total downloads: 198,199**
 
 ### Apps
 
 - **[yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2)** — A portable video downloader for Windows.<br>
-  Latest [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.05) → 2,050 downloads · 20,192 total · ★ 342
+  Latest [2026.12.05](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.05) → 2,149 downloads · 20,295 total · ★ 346
 - **[Sunohozen](https://github.com/kannagi0303/Sunohozen)** — Back up and play your Suno songs on Windows.<br>
-  Latest [v0.2.0](https://github.com/kannagi0303/Sunohozen/releases/tag/v0.2.0) → 0 downloads · 0 total
+  Latest [v0.2.0](https://github.com/kannagi0303/Sunohozen/releases/tag/v0.2.0) → 1 downloads · 1 total · ★ 1
 - **[MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition)** — Improve video quality and motion on Windows.<br>
-  Latest [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.1) → 42 downloads · 75 total · ★ 5
+  Latest [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.1) → 43 downloads · 76 total · ★ 5
 - **[RelayGate](https://github.com/kannagi0303/RelayGate)** — A Windows proxy for filtering and routing web traffic.<br>
   Latest [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/tag/v0.4.0) → 2 downloads · 20 total · ★ 4
 - **[yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui)** — The original Windows GUI for yt-dlp.<br>
-  No longer maintained · Latest [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,398 downloads · 177,789 total · ★ 2,761
+  No longer maintained · Latest [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,412 downloads · 177,803 total · ★ 2,761
 
 ### Libraries
 
 - **[SharedYAML](https://github.com/kannagi0303/SharedYAML)** — Share YAML data across apps and watch for changes.<br>
-  Latest [v0.4.1](https://github.com/kannagi0303/SharedYAML/releases/tag/v0.4.1) → 2 downloads · 4 total
-- **[LocaleYAML](https://github.com/kannagi0303/LocaleYAML)** — Translate Rust apps with YAML and reload translations live.
+  Latest [v0.4.1](https://github.com/kannagi0303/SharedYAML/releases/tag/v0.4.1) → 2 downloads · 4 total · ★ 1
+- **[LocaleYAML](https://github.com/kannagi0303/LocaleYAML)** — Translate Rust apps with YAML and reload translations live.<br>
+  ★ 1
 - **[egui_rell](https://github.com/kannagi0303/egui_rell)** — A XAML-like layout library for egui.
 
 ### Other repositories
