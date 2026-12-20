@@ -45,20 +45,20 @@ Feel free to communicate with me in English, Traditional Chinese, or Japanese.
 ## Projects
 
 <!-- downloads:start -->
-**Total downloads: 198,413**
+**Total downloads: 198,692**
 
 ### Apps
 
 - **[yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2)** — A portable video downloader for Windows.<br>
-  Latest [2026.12.19](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.19) → 31 downloads · 20,467 total · ★ 347
+  Latest [2026.12.19](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.19) → 267 downloads · 20,714 total · ★ 351
 - **[Sunohozen](https://github.com/kannagi0303/Sunohozen)** — Back up and play your Suno songs on Windows.<br>
   Latest [v0.2.0](https://github.com/kannagi0303/Sunohozen/releases/tag/v0.2.0) → 1 downloads · 1 total · ★ 1
 - **[MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition)** — Improve video quality and motion on Windows.<br>
-  Latest [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.1) → 43 downloads · 76 total · ★ 5
+  Latest [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.1) → 44 downloads · 77 total · ★ 6
 - **[RelayGate](https://github.com/kannagi0303/RelayGate)** — A Windows proxy for filtering and routing web traffic.<br>
   Latest [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/tag/v0.4.0) → 2 downloads · 20 total · ★ 4
 - **[yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui)** — The original Windows GUI for yt-dlp.<br>
-  No longer maintained · Latest [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,446 downloads · 177,845 total · ★ 2,760
+  No longer maintained · Latest [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,477 downloads · 177,876 total · ★ 2,761
 
 ### Libraries
 
@@ -71,7 +71,9 @@ Feel free to communicate with me in English, Traditional Chinese, or Japanese.
 ### Other repositories
 
 - **[kannagi0303](https://github.com/kannagi0303/kannagi0303)** — My GitHub profile and project statistics.
-- **[gpui-vitra](https://github.com/kannagi0303/gpui-vitra)**
+- **[gpui-vitra](https://github.com/kannagi0303/gpui-vitra)**<br>
+  ★ 1
+- **[web-vitra](https://github.com/kannagi0303/web-vitra)**
 <!-- downloads:end -->
 
 The first count is for the latest release. The total includes all public releases. Counts update daily.

@@ -45,20 +45,20 @@
 ## プロジェクト
 
 <!-- downloads:start -->
-**総ダウンロード数：198,413**
+**総ダウンロード数：198,692**
 
 ### アプリ
 
 - **[yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2)** — Windows 用のポータブル動画ダウンローダー。<br>
-  最新版 [2026.12.19](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.19) → 31 件のダウンロード · 累計 20,467 件のダウンロード · ★ 347
+  最新版 [2026.12.19](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.19) → 267 件のダウンロード · 累計 20,714 件のダウンロード · ★ 351
 - **[Sunohozen](https://github.com/kannagi0303/Sunohozen)** — Windows で Suno の曲をバックアップして再生できます。<br>
   最新版 [v0.2.0](https://github.com/kannagi0303/Sunohozen/releases/tag/v0.2.0) → 1 件のダウンロード · 累計 1 件のダウンロード · ★ 1
 - **[MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition)** — Windows で動画の画質と動きの滑らかさを向上させます。<br>
-  最新版 [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.1) → 43 件のダウンロード · 累計 76 件のダウンロード · ★ 5
+  最新版 [v0.3.1](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.1) → 44 件のダウンロード · 累計 77 件のダウンロード · ★ 6
 - **[RelayGate](https://github.com/kannagi0303/RelayGate)** — Web 通信のフィルタリングと転送を行う Windows 用プロキシ。<br>
   最新版 [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/tag/v0.4.0) → 2 件のダウンロード · 累計 20 件のダウンロード · ★ 4
 - **[yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui)** — yt-dlp 向けの初代 Windows 用 GUI。<br>
-  メンテナンス終了 · 最新版 [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,446 件のダウンロード · 累計 177,845 件のダウンロード · ★ 2,760
+  メンテナンス終了 · 最新版 [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,477 件のダウンロード · 累計 177,876 件のダウンロード · ★ 2,761
 
 ### ライブラリ
 
@@ -71,7 +71,9 @@
 ### その他のリポジトリ
 
 - **[kannagi0303](https://github.com/kannagi0303/kannagi0303)** — GitHub のプロフィールとプロジェクト統計。
-- **[gpui-vitra](https://github.com/kannagi0303/gpui-vitra)**
+- **[gpui-vitra](https://github.com/kannagi0303/gpui-vitra)**<br>
+  ★ 1
+- **[web-vitra](https://github.com/kannagi0303/web-vitra)**
 <!-- downloads:end -->
 
 最新版は最新の正式リリース、累計は公開中の全リリースの添付ファイルを対象に集計しています。毎日更新します。
