@@ -45,20 +45,20 @@
 ## プロジェクト
 
 <!-- downloads:start -->
-**総ダウンロード数：199,474**
+**総ダウンロード数：199,661**
 
 ### アプリ
 
 - **[yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2)** — Windows 用のポータブル動画ダウンローダー。<br>
-  最新版 [2026.12.19](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.19) → 897 件のダウンロード · 累計 21,361 件のダウンロード · ★ 356
+  最新版 [2026.12.19](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.19) → 1,045 件のダウンロード · 累計 21,513 件のダウンロード · ★ 358
 - **[Sunohozen](https://github.com/kannagi0303/Sunohozen)** — Windows で Suno の曲をバックアップして再生できます。<br>
   最新版 [v0.2.0](https://github.com/kannagi0303/Sunohozen/releases/tag/v0.2.0) → 2 件のダウンロード · 累計 2 件のダウンロード · ★ 1
 - **[MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition)** — Windows で動画の画質と動きの滑らかさを向上させます。<br>
-  最新版 [v0.3.3](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.3) → 17 件のダウンロード · 累計 101 件のダウンロード · ★ 7
+  最新版 [v0.3.3](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.3) → 18 件のダウンロード · 累計 102 件のダウンロード · ★ 7
 - **[RelayGate](https://github.com/kannagi0303/RelayGate)** — Web 通信のフィルタリングと転送を行う Windows 用プロキシ。<br>
   最新版 [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/tag/v0.4.0) → 2 件のダウンロード · 累計 20 件のダウンロード · ★ 4
 - **[yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui)** — yt-dlp 向けの初代 Windows 用 GUI。<br>
-  メンテナンス終了 · 最新版 [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,587 件のダウンロード · 累計 177,986 件のダウンロード · ★ 2,765
+  メンテナンス終了 · 最新版 [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,621 件のダウンロード · 累計 178,020 件のダウンロード · ★ 2,766
 
 ### ライブラリ
 
