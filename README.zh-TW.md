@@ -45,20 +45,20 @@
 ## 專案
 
 <!-- downloads:start -->
-**總下載次數：199,661**
+**總下載次數：199,923**
 
 ### 應用程式
 
 - **[yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2)** — Windows 可攜式影片下載工具。<br>
-  最新版 [2026.12.19](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.19) → 1,045 次下載 · 累計 21,513 次下載 · ★ 358
+  最新版 [2026.12.26](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.26) → 42 次下載 · 累計 21,723 次下載 · ★ 358
 - **[Sunohozen](https://github.com/kannagi0303/Sunohozen)** — 在 Windows 上備份和播放 Suno 歌曲。<br>
   最新版 [v0.2.0](https://github.com/kannagi0303/Sunohozen/releases/tag/v0.2.0) → 2 次下載 · 累計 2 次下載 · ★ 1
 - **[MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition)** — 提升 Windows 影片畫質與播放流暢度。<br>
-  最新版 [v0.3.3](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.3) → 18 次下載 · 累計 102 次下載 · ★ 7
+  最新版 [v0.3.3](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.3.3) → 26 次下載 · 累計 110 次下載 · ★ 7
 - **[RelayGate](https://github.com/kannagi0303/RelayGate)** — 用於過濾和轉送網路流量的 Windows 代理伺服器。<br>
   最新版 [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/tag/v0.4.0) → 2 次下載 · 累計 20 次下載 · ★ 4
 - **[yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui)** — 最初為 yt-dlp 製作的 Windows 圖形介面。<br>
-  停止維護 · 最新版 [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,621 次下載 · 累計 178,020 次下載 · ★ 2,766
+  停止維護 · 最新版 [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,665 次下載 · 累計 178,064 次下載 · ★ 2,766
 
 ### 程式庫
 
