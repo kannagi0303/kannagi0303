@@ -45,20 +45,20 @@ Feel free to communicate with me in English, Traditional Chinese, or Japanese.
 ## Projects
 
 <!-- downloads:start -->
-**Total downloads: 200,898**
+**Total downloads: 201,144**
 
 ### Apps
 
 - **[yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2)** — A portable video downloader for Windows.<br>
-  Latest [2026.12.26](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.26) → 828 downloads · 22,557 total · ★ 365
+  Latest [2026.12.26](https://github.com/kannagi0303/yt-dlp-gui-v2/releases/tag/2026.12.26) → 1,029 downloads · 22,766 total · ★ 365
 - **[Sunohozen](https://github.com/kannagi0303/Sunohozen)** — Back up and play your Suno songs on Windows.<br>
   Latest [v0.2.0](https://github.com/kannagi0303/Sunohozen/releases/tag/v0.2.0) → 3 downloads · 3 total · ★ 1
 - **[MPC-VR-Edition](https://github.com/kannagi0303/MPC-VR-Edition)** — Improve video quality and motion on Windows.<br>
-  Latest [v0.4.0](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.4.0) → 1 downloads · 119 total · ★ 7
+  Latest [v0.4.0](https://github.com/kannagi0303/MPC-VR-Edition/releases/tag/v0.4.0) → 5 downloads · 123 total · ★ 7
 - **[RelayGate](https://github.com/kannagi0303/RelayGate)** — A Windows proxy for filtering and routing web traffic.<br>
   Latest [v0.4.0](https://github.com/kannagi0303/RelayGate/releases/tag/v0.4.0) → 3 downloads · 21 total · ★ 4
 - **[yt-dlp-gui](https://github.com/kannagi0303/yt-dlp-gui)** — The original Windows GUI for yt-dlp.<br>
-  No longer maintained · Latest [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,788 downloads · 178,194 total · ★ 2,767
+  No longer maintained · Latest [2023.03.28](https://github.com/kannagi0303/yt-dlp-gui/releases/tag/2023.03.28) → 159,821 downloads · 178,227 total · ★ 2,769
 
 ### Libraries
 
